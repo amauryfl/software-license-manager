@@ -1,0 +1,802 @@
+[
+  {
+    "name": "Microsoft Windows 11 Pro",
+    "category": "SISTEMAS OPERATIVOS"
+  },
+  {
+    "name": "Microsoft Windows Server 2022",
+    "category": "SISTEMAS OPERATIVOS"
+  },
+  {
+    "name": "Red Hat Enterprise Linux",
+    "category": "SISTEMAS OPERATIVOS"
+  },
+  {
+    "name": "SUSE Linux Enterprise Server",
+    "category": "SISTEMAS OPERATIVOS"
+  },
+  {
+    "name": "Oracle Linux Premier Support",
+    "category": "SISTEMAS OPERATIVOS"
+  },
+  {
+    "name": "Microsoft 365",
+    "category": "OFIMATICA Y PRODUCTIVIDAD"
+  },
+  {
+    "name": "Google Workspace",
+    "category": "OFIMATICA Y PRODUCTIVIDAD"
+  },
+  {
+    "name": "Zoho Workplace",
+    "category": "OFIMATICA Y PRODUCTIVIDAD"
+  },
+  {
+    "name": "Corel WordPerfect Office",
+    "category": "OFIMATICA Y PRODUCTIVIDAD"
+  },
+  {
+    "name": "SoftMaker Office",
+    "category": "OFIMATICA Y PRODUCTIVIDAD"
+  },
+  {
+    "name": "Adobe Photoshop",
+    "category": "DISEÑO GRAFICO Y CREATIVIDAD"
+  },
+  {
+    "name": "Adobe Illustrator",
+    "category": "DISEÑO GRAFICO Y CREATIVIDAD"
+  },
+  {
+    "name": "Adobe InDesign",
+    "category": "DISEÑO GRAFICO Y CREATIVIDAD"
+  },
+  {
+    "name": "Adobe Acrobat Pro",
+    "category": "DISEÑO GRAFICO Y CREATIVIDAD"
+  },
+  {
+    "name": "Adobe Lightroom",
+    "category": "DISEÑO GRAFICO Y CREATIVIDAD"
+  },
+  {
+    "name": "Figma",
+    "category": "DISEÑO GRAFICO Y CREATIVIDAD"
+  },
+  {
+    "name": "Sketch",
+    "category": "DISEÑO GRAFICO Y CREATIVIDAD"
+  },
+  {
+    "name": "CorelDRAW Graphics Suite",
+    "category": "DISEÑO GRAFICO Y CREATIVIDAD"
+  },
+  {
+    "name": "Affinity Photo",
+    "category": "DISEÑO GRAFICO Y CREATIVIDAD"
+  },
+  {
+    "name": "Affinity Designer",
+    "category": "DISEÑO GRAFICO Y CREATIVIDAD"
+  },
+  {
+    "name": "Affinity Publisher",
+    "category": "DISEÑO GRAFICO Y CREATIVIDAD"
+  },
+  {
+    "name": "Canva Pro",
+    "category": "DISEÑO GRAFICO Y CREATIVIDAD"
+  },
+  {
+    "name": "Capture One",
+    "category": "DISEÑO GRAFICO Y CREATIVIDAD"
+  },
+  {
+    "name": "JetBrains IntelliJ IDEA Ultimate",
+    "category": "DESARROLLO DE SOFTWARE / IDEs"
+  },
+  {
+    "name": "JetBrains PyCharm Professional",
+    "category": "DESARROLLO DE SOFTWARE / IDEs"
+  },
+  {
+    "name": "JetBrains WebStorm",
+    "category": "DESARROLLO DE SOFTWARE / IDEs"
+  },
+  {
+    "name": "JetBrains CLion",
+    "category": "DESARROLLO DE SOFTWARE / IDEs"
+  },
+  {
+    "name": "JetBrains Rider",
+    "category": "DESARROLLO DE SOFTWARE / IDEs"
+  },
+  {
+    "name": "JetBrains DataGrip",
+    "category": "DESARROLLO DE SOFTWARE / IDEs"
+  },
+  {
+    "name": "Visual Studio Professional",
+    "category": "DESARROLLO DE SOFTWARE / IDEs"
+  },
+  {
+    "name": "Postman Enterprise",
+    "category": "DESARROLLO DE SOFTWARE / IDEs"
+  },
+  {
+    "name": "Sublime Text",
+    "category": "DESARROLLO DE SOFTWARE / IDEs"
+  },
+  {
+    "name": "MATLAB",
+    "category": "DESARROLLO DE SOFTWARE / IDEs"
+  },
+  {
+    "name": "Embarcadero RAD Studio",
+    "category": "DESARROLLO DE SOFTWARE / IDEs"
+  },
+  {
+    "name": "Oracle Database Enterprise Edition",
+    "category": "BASES DE DATOS"
+  },
+  {
+    "name": "Microsoft SQL Server",
+    "category": "BASES DE DATOS"
+  },
+  {
+    "name": "IBM Db2",
+    "category": "BASES DE DATOS"
+  },
+  {
+    "name": "SAP HANA",
+    "category": "BASES DE DATOS"
+  },
+  {
+    "name": "MongoDB Enterprise Advanced",
+    "category": "BASES DE DATOS"
+  },
+  {
+    "name": "Teradata Vantage",
+    "category": "BASES DE DATOS"
+  },
+  {
+    "name": "Redis Enterprise",
+    "category": "BASES DE DATOS"
+  },
+  {
+    "name": "Couchbase Server",
+    "category": "BASES DE DATOS"
+  },
+  {
+    "name": "SAP S/4HANA",
+    "category": "ERP"
+  },
+  {
+    "name": "SAP Business One",
+    "category": "ERP"
+  },
+  {
+    "name": "Oracle NetSuite",
+    "category": "ERP"
+  },
+  {
+    "name": "Microsoft Dynamics 365",
+    "category": "ERP"
+  },
+  {
+    "name": "Infor CloudSuite",
+    "category": "ERP"
+  },
+  {
+    "name": "Epicor ERP",
+    "category": "ERP"
+  },
+  {
+    "name": "Sage X3",
+    "category": "ERP"
+  },
+  {
+    "name": "QAD Adaptive ERP",
+    "category": "ERP"
+  },
+  {
+    "name": "Salesforce Sales Cloud",
+    "category": "CRM"
+  },
+  {
+    "name": "HubSpot CRM",
+    "category": "CRM"
+  },
+  {
+    "name": "Zoho CRM",
+    "category": "CRM"
+  },
+  {
+    "name": "Microsoft Dynamics 365 Customer Engagement",
+    "category": "CRM"
+  },
+  {
+    "name": "Pipedrive",
+    "category": "CRM"
+  },
+  {
+    "name": "SugarCRM",
+    "category": "CRM"
+  },
+  {
+    "name": "Norton 360",
+    "category": "CIBERSEGURIDAD"
+  },
+  {
+    "name": "McAfee Total Protection",
+    "category": "CIBERSEGURIDAD"
+  },
+  {
+    "name": "Bitdefender GravityZone",
+    "category": "CIBERSEGURIDAD"
+  },
+  {
+    "name": "Kaspersky Endpoint Security",
+    "category": "CIBERSEGURIDAD"
+  },
+  {
+    "name": "CrowdStrike Falcon",
+    "category": "CIBERSEGURIDAD"
+  },
+  {
+    "name": "Symantec Endpoint Protection",
+    "category": "CIBERSEGURIDAD"
+  },
+  {
+    "name": "Sophos Intercept X",
+    "category": "CIBERSEGURIDAD"
+  },
+  {
+    "name": "Trend Micro Apex One",
+    "category": "CIBERSEGURIDAD"
+  },
+  {
+    "name": "ESET PROTECT",
+    "category": "CIBERSEGURIDAD"
+  },
+  {
+    "name": "Malwarebytes Premium",
+    "category": "CIBERSEGURIDAD"
+  },
+  {
+    "name": "Fortinet FortiGate",
+    "category": "CIBERSEGURIDAD"
+  },
+  {
+    "name": "Palo Alto Networks Cortex XDR",
+    "category": "CIBERSEGURIDAD"
+  },
+  {
+    "name": "SentinelOne Singularity",
+    "category": "CIBERSEGURIDAD"
+  },
+  {
+    "name": "VMware vSphere",
+    "category": "VIRTUALIZACION Y NUBE"
+  },
+  {
+    "name": "VMware Workstation Pro",
+    "category": "VIRTUALIZACION Y NUBE"
+  },
+  {
+    "name": "Citrix Virtual Apps and Desktops",
+    "category": "VIRTUALIZACION Y NUBE"
+  },
+  {
+    "name": "Parallels Desktop",
+    "category": "VIRTUALIZACION Y NUBE"
+  },
+  {
+    "name": "Nutanix Cloud Platform",
+    "category": "VIRTUALIZACION Y NUBE"
+  },
+  {
+    "name": "Red Hat OpenShift",
+    "category": "VIRTUALIZACION Y NUBE"
+  },
+  {
+    "name": "SUSE Rancher Prime",
+    "category": "VIRTUALIZACION Y NUBE"
+  },
+  {
+    "name": "Docker Business",
+    "category": "VIRTUALIZACION Y NUBE"
+  },
+  {
+    "name": "Atlassian Jira Software",
+    "category": "GESTION DE PROYECTOS Y COLABORACION"
+  },
+  {
+    "name": "Atlassian Confluence",
+    "category": "GESTION DE PROYECTOS Y COLABORACION"
+  },
+  {
+    "name": "Asana",
+    "category": "GESTION DE PROYECTOS Y COLABORACION"
+  },
+  {
+    "name": "Monday.com",
+    "category": "GESTION DE PROYECTOS Y COLABORACION"
+  },
+  {
+    "name": "Trello Business Class",
+    "category": "GESTION DE PROYECTOS Y COLABORACION"
+  },
+  {
+    "name": "Smartsheet",
+    "category": "GESTION DE PROYECTOS Y COLABORACION"
+  },
+  {
+    "name": "Wrike",
+    "category": "GESTION DE PROYECTOS Y COLABORACION"
+  },
+  {
+    "name": "Basecamp",
+    "category": "GESTION DE PROYECTOS Y COLABORACION"
+  },
+  {
+    "name": "ClickUp",
+    "category": "GESTION DE PROYECTOS Y COLABORACION"
+  },
+  {
+    "name": "Microsoft Project",
+    "category": "GESTION DE PROYECTOS Y COLABORACION"
+  },
+  {
+    "name": "Zoom Workplace",
+    "category": "COMUNICACION Y VIDEOCONFERENCIA"
+  },
+  {
+    "name": "Slack",
+    "category": "COMUNICACION Y VIDEOCONFERENCIA"
+  },
+  {
+    "name": "Microsoft Teams Premium",
+    "category": "COMUNICACION Y VIDEOCONFERENCIA"
+  },
+  {
+    "name": "RingCentral",
+    "category": "COMUNICACION Y VIDEOCONFERENCIA"
+  },
+  {
+    "name": "Cisco Webex Suite",
+    "category": "COMUNICACION Y VIDEOCONFERENCIA"
+  },
+  {
+    "name": "GoTo Meeting",
+    "category": "COMUNICACION Y VIDEOCONFERENCIA"
+  },
+  {
+    "name": "QuickBooks Online",
+    "category": "CONTABILIDAD Y FINANZAS"
+  },
+  {
+    "name": "QuickBooks Desktop",
+    "category": "CONTABILIDAD Y FINANZAS"
+  },
+  {
+    "name": "Sage 50",
+    "category": "CONTABILIDAD Y FINANZAS"
+  },
+  {
+    "name": "Xero",
+    "category": "CONTABILIDAD Y FINANZAS"
+  },
+  {
+    "name": "FreshBooks",
+    "category": "CONTABILIDAD Y FINANZAS"
+  },
+  {
+    "name": "Zoho Books",
+    "category": "CONTABILIDAD Y FINANZAS"
+  },
+  {
+    "name": "Autodesk AutoCAD",
+    "category": "CAD / INGENIERIA / MANUFACTURA"
+  },
+  {
+    "name": "Autodesk Revit",
+    "category": "CAD / INGENIERIA / MANUFACTURA"
+  },
+  {
+    "name": "Autodesk Inventor",
+    "category": "CAD / INGENIERIA / MANUFACTURA"
+  },
+  {
+    "name": "Autodesk Fusion 360",
+    "category": "CAD / INGENIERIA / MANUFACTURA"
+  },
+  {
+    "name": "Dassault Systemes SolidWorks",
+    "category": "CAD / INGENIERIA / MANUFACTURA"
+  },
+  {
+    "name": "PTC Creo",
+    "category": "CAD / INGENIERIA / MANUFACTURA"
+  },
+  {
+    "name": "Siemens NX",
+    "category": "CAD / INGENIERIA / MANUFACTURA"
+  },
+  {
+    "name": "Bentley MicroStation",
+    "category": "CAD / INGENIERIA / MANUFACTURA"
+  },
+  {
+    "name": "ANSYS Mechanical",
+    "category": "CAD / INGENIERIA / MANUFACTURA"
+  },
+  {
+    "name": "Dassault Systemes CATIA",
+    "category": "CAD / INGENIERIA / MANUFACTURA"
+  },
+  {
+    "name": "Vectorworks",
+    "category": "CAD / INGENIERIA / MANUFACTURA"
+  },
+  {
+    "name": "Avid Pro Tools",
+    "category": "EDICION DE VIDEO, AUDIO Y MUSICA"
+  },
+  {
+    "name": "Avid Media Composer",
+    "category": "EDICION DE VIDEO, AUDIO Y MUSICA"
+  },
+  {
+    "name": "Apple Final Cut Pro",
+    "category": "EDICION DE VIDEO, AUDIO Y MUSICA"
+  },
+  {
+    "name": "Apple Logic Pro",
+    "category": "EDICION DE VIDEO, AUDIO Y MUSICA"
+  },
+  {
+    "name": "Ableton Live",
+    "category": "EDICION DE VIDEO, AUDIO Y MUSICA"
+  },
+  {
+    "name": "Steinberg Cubase",
+    "category": "EDICION DE VIDEO, AUDIO Y MUSICA"
+  },
+  {
+    "name": "Blackmagic DaVinci Resolve Studio",
+    "category": "EDICION DE VIDEO, AUDIO Y MUSICA"
+  },
+  {
+    "name": "Vegas Pro (Boris FX)",
+    "category": "EDICION DE VIDEO, AUDIO Y MUSICA"
+  },
+  {
+    "name": "Adobe Premiere Pro",
+    "category": "EDICION DE VIDEO, AUDIO Y MUSICA"
+  },
+  {
+    "name": "Adobe After Effects",
+    "category": "EDICION DE VIDEO, AUDIO Y MUSICA"
+  },
+  {
+    "name": "Veeam Backup & Replication",
+    "category": "COPIAS DE SEGURIDAD Y RECUPERACION"
+  },
+  {
+    "name": "Acronis Cyber Protect",
+    "category": "COPIAS DE SEGURIDAD Y RECUPERACION"
+  },
+  {
+    "name": "NetBackup (Cohesity)",
+    "category": "COPIAS DE SEGURIDAD Y RECUPERACION"
+  },
+  {
+    "name": "Commvault",
+    "category": "COPIAS DE SEGURIDAD Y RECUPERACION"
+  },
+  {
+    "name": "Arcserve UDP",
+    "category": "COPIAS DE SEGURIDAD Y RECUPERACION"
+  },
+  {
+    "name": "Cisco Meraki",
+    "category": "REDES Y MONITOREO IT"
+  },
+  {
+    "name": "SolarWinds Network Performance Monitor",
+    "category": "REDES Y MONITOREO IT"
+  },
+  {
+    "name": "Paessler PRTG Network Monitor",
+    "category": "REDES Y MONITOREO IT"
+  },
+  {
+    "name": "ManageEngine OpManager",
+    "category": "REDES Y MONITOREO IT"
+  },
+  {
+    "name": "Datadog",
+    "category": "REDES Y MONITOREO IT"
+  },
+  {
+    "name": "NinjaOne",
+    "category": "REDES Y MONITOREO IT"
+  },
+  {
+    "name": "Tableau",
+    "category": "ANALITICA DE DATOS Y BI"
+  },
+  {
+    "name": "Microsoft Power BI Pro",
+    "category": "ANALITICA DE DATOS Y BI"
+  },
+  {
+    "name": "Qlik Sense",
+    "category": "ANALITICA DE DATOS Y BI"
+  },
+  {
+    "name": "SAP BusinessObjects",
+    "category": "ANALITICA DE DATOS Y BI"
+  },
+  {
+    "name": "Domo",
+    "category": "ANALITICA DE DATOS Y BI"
+  },
+  {
+    "name": "Sisense",
+    "category": "ANALITICA DE DATOS Y BI"
+  },
+  {
+    "name": "Spotfire",
+    "category": "ANALITICA DE DATOS Y BI"
+  },
+  {
+    "name": "Alteryx Designer",
+    "category": "ANALITICA DE DATOS Y BI"
+  },
+  {
+    "name": "SEMrush",
+    "category": "MARKETING DIGITAL Y SEO"
+  },
+  {
+    "name": "Ahrefs",
+    "category": "MARKETING DIGITAL Y SEO"
+  },
+  {
+    "name": "Moz Pro",
+    "category": "MARKETING DIGITAL Y SEO"
+  },
+  {
+    "name": "Mailchimp",
+    "category": "MARKETING DIGITAL Y SEO"
+  },
+  {
+    "name": "HubSpot Marketing Hub",
+    "category": "MARKETING DIGITAL Y SEO"
+  },
+  {
+    "name": "Hootsuite",
+    "category": "MARKETING DIGITAL Y SEO"
+  },
+  {
+    "name": "Constant Contact",
+    "category": "MARKETING DIGITAL Y SEO"
+  },
+  {
+    "name": "ActiveCampaign",
+    "category": "MARKETING DIGITAL Y SEO"
+  },
+  {
+    "name": "Adobe Marketo Engage",
+    "category": "MARKETING DIGITAL Y SEO"
+  },
+  {
+    "name": "Wolfram Mathematica",
+    "category": "SOFTWARE CIENTIFICO Y ESTADISTICO"
+  },
+  {
+    "name": "IBM SPSS Statistics",
+    "category": "SOFTWARE CIENTIFICO Y ESTADISTICO"
+  },
+  {
+    "name": "SAS (Statistical Analysis System)",
+    "category": "SOFTWARE CIENTIFICO Y ESTADISTICO"
+  },
+  {
+    "name": "Minitab",
+    "category": "SOFTWARE CIENTIFICO Y ESTADISTICO"
+  },
+  {
+    "name": "OriginLab Origin",
+    "category": "SOFTWARE CIENTIFICO Y ESTADISTICO"
+  },
+  {
+    "name": "National Instruments LabVIEW",
+    "category": "SOFTWARE CIENTIFICO Y ESTADISTICO"
+  },
+  {
+    "name": "Adobe Commerce (Magento Commerce)",
+    "category": "E-COMMERCE Y CMS"
+  },
+  {
+    "name": "Shopify Plus",
+    "category": "E-COMMERCE Y CMS"
+  },
+  {
+    "name": "BigCommerce Enterprise",
+    "category": "E-COMMERCE Y CMS"
+  },
+  {
+    "name": "Sitecore XP",
+    "category": "E-COMMERCE Y CMS"
+  },
+  {
+    "name": "Optimizely Content Cloud",
+    "category": "E-COMMERCE Y CMS"
+  },
+  {
+    "name": "WordPress VIP",
+    "category": "E-COMMERCE Y CMS"
+  },
+  {
+    "name": "Workday HCM",
+    "category": "RECURSOS HUMANOS"
+  },
+  {
+    "name": "SAP SuccessFactors",
+    "category": "RECURSOS HUMANOS"
+  },
+  {
+    "name": "BambooHR",
+    "category": "RECURSOS HUMANOS"
+  },
+  {
+    "name": "ADP Workforce Now",
+    "category": "RECURSOS HUMANOS"
+  },
+  {
+    "name": "UKG Pro",
+    "category": "RECURSOS HUMANOS"
+  },
+  {
+    "name": "ServiceNow",
+    "category": "ITSM Y MESA DE AYUDA"
+  },
+  {
+    "name": "Zendesk",
+    "category": "ITSM Y MESA DE AYUDA"
+  },
+  {
+    "name": "Freshdesk",
+    "category": "ITSM Y MESA DE AYUDA"
+  },
+  {
+    "name": "BMC Helix ITSM",
+    "category": "ITSM Y MESA DE AYUDA"
+  },
+  {
+    "name": "ManageEngine ServiceDesk Plus",
+    "category": "ITSM Y MESA DE AYUDA"
+  },
+  {
+    "name": "Ivanti Neurons for ITSM",
+    "category": "ITSM Y MESA DE AYUDA"
+  },
+  {
+    "name": "Unity Pro",
+    "category": "MOTORES 3D Y VIDEOJUEGOS"
+  },
+  {
+    "name": "Unreal Engine (licencia empresarial)",
+    "category": "MOTORES 3D Y VIDEOJUEGOS"
+  },
+  {
+    "name": "Autodesk Maya",
+    "category": "MOTORES 3D Y VIDEOJUEGOS"
+  },
+  {
+    "name": "Maxon Cinema 4D",
+    "category": "MOTORES 3D Y VIDEOJUEGOS"
+  },
+  {
+    "name": "Maxon ZBrush",
+    "category": "MOTORES 3D Y VIDEOJUEGOS"
+  },
+  {
+    "name": "SideFX Houdini",
+    "category": "MOTORES 3D Y VIDEOJUEGOS"
+  },
+  {
+    "name": "Okta Identity Cloud",
+    "category": "IAM"
+  },
+  {
+    "name": "Microsoft Entra ID (Azure AD Premium)",
+    "category": "IAM"
+  },
+  {
+    "name": "Ping Identity",
+    "category": "IAM"
+  },
+  {
+    "name": "OneLogin",
+    "category": "IAM"
+  },
+  {
+    "name": "CyberArk Identity",
+    "category": "IAM"
+  },
+  {
+    "name": "DocuSign",
+    "category": "FIRMA ELECTRONICA Y GESTION DOCUMENTAL"
+  },
+  {
+    "name": "Adobe Acrobat Sign",
+    "category": "FIRMA ELECTRONICA Y GESTION DOCUMENTAL"
+  },
+  {
+    "name": "PandaDoc",
+    "category": "FIRMA ELECTRONICA Y GESTION DOCUMENTAL"
+  },
+  {
+    "name": "airSlate SignNow",
+    "category": "FIRMA ELECTRONICA Y GESTION DOCUMENTAL"
+  },
+  {
+    "name": "Dropbox Sign",
+    "category": "FIRMA ELECTRONICA Y GESTION DOCUMENTAL"
+  },
+  {
+    "name": "Dropbox Business",
+    "category": "ALMACENAMIENTO Y COLABORACION EN LA NUBE"
+  },
+  {
+    "name": "Box Business",
+    "category": "ALMACENAMIENTO Y COLABORACION EN LA NUBE"
+  },
+  {
+    "name": "Egnyte",
+    "category": "ALMACENAMIENTO Y COLABORACION EN LA NUBE"
+  },
+  {
+    "name": "WeTransfer Pro",
+    "category": "ALMACENAMIENTO Y COLABORACION EN LA NUBE"
+  },
+  {
+    "name": "Balsamiq Wireframes",
+    "category": "DISEÑO UI/UX Y PROTOTIPADO"
+  },
+  {
+    "name": "Axure RP",
+    "category": "DISEÑO UI/UX Y PROTOTIPADO"
+  },
+  {
+    "name": "UXPin",
+    "category": "DISEÑO UI/UX Y PROTOTIPADO"
+  },
+  {
+    "name": "GitHub Enterprise",
+    "category": "DEVOPS Y CONTROL DE VERSIONES"
+  },
+  {
+    "name": "GitLab Ultimate",
+    "category": "DEVOPS Y CONTROL DE VERSIONES"
+  },
+  {
+    "name": "Atlassian Bitbucket Premium",
+    "category": "DEVOPS Y CONTROL DE VERSIONES"
+  },
+  {
+    "name": "CircleCI",
+    "category": "DEVOPS Y CONTROL DE VERSIONES"
+  },
+  {
+    "name": "CloudBees CI",
+    "category": "DEVOPS Y CONTROL DE VERSIONES"
+  },
+  {
+    "name": "JFrog Artifactory",
+    "category": "DEVOPS Y CONTROL DE VERSIONES"
+  }
+]
